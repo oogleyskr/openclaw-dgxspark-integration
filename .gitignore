@@ -1,0 +1,24 @@
+# Secrets and sensitive configs
+configs/openclaw.json
+*.key
+*.pem
+.env
+.env.*
+
+# OpenClaw workspace (may contain private data)
+workspace/
+
+# Logs
+*.log
+logs/
+
+# Backups (may contain sensitive data)
+backups/*.tar.gz
+backups/*.json
+
+# Node modules (if any)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
